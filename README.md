@@ -9,6 +9,14 @@ I’m pursuing an MSc in Information Technology specialising in Big Data Analyti
 
 ## Selected projects
 
+### [Household poverty classification in Rwanda](https://github.com/Ines-cod/rwanda-poverty-classification)
+
+Does class weighting improve the way a model ranks households, or simply change which predictions cross the threshold? This scikit-learn experiment compares four models on held-out survey clusters and examines the trade-off between missed cases and false positives.
+
+### [Fleet Hub · Vehicle history demo](https://github.com/Ines-cod/fleet-hub-demo)
+
+A registration plate can belong to different vehicles over time. This standalone Python and SQLite example uses fictional records to show how to reconstruct past assignments and prevent conflicting allocations. Seven tests cover the handover rules and historical queries.
+
 ### [Smart energy monitoring](https://github.com/Ines-cod/smart-energy-grid-monitoring-system)
 
 How do you move readings from 1,000 simulated meters into a dashboard? I co-developed a Python pipeline that streams measurements over MQTT into TimescaleDB. The project explores how database partitioning affects query time and storage.
