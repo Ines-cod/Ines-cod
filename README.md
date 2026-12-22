@@ -9,6 +9,10 @@ I’m pursuing an MSc in Information Technology specialising in Big Data Analyti
 
 ## Selected projects
 
+### [Shiftcast · Interactive mobility forecast](https://ines-cod.github.io/shiftcast/)
+
+When would ride requests exceed service capacity? Try a Kigali-inspired scenario, adjust the weather and replay a demand shock. This project uses synthetic data, Poisson regression and an interactive model monitor. The [source repository](https://github.com/Ines-cod/shiftcast) includes the training pipeline, FastAPI service, Dockerfile and tests.
+
 ### [Household poverty classification in Rwanda](https://github.com/Ines-cod/rwanda-poverty-classification)
 
 Does class weighting improve the way a model ranks households, or simply change which predictions cross the threshold? This scikit-learn experiment compares four models on held-out survey clusters and examines the trade-off between missed cases and false positives.
