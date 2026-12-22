@@ -1,34 +1,29 @@
-# Ines Mutesi
+# Hey, I’m Ines 👋
 
-**Data science · Data engineering · Machine learning**  
-Kigali, Rwanda
+I’m based in Kigali, and I have a habit of turning “wait, what if…” into a Python project.
 
-I work as a Data Analyst and Data Protection Officer at Volkswagen Mobility Solutions Rwanda. I use booking and vehicle data to understand how people move, where demand goes unmet and how teams can improve service while protecting customer information.
+I like building things you can play with. I also like figuring out why a perfectly reasonable SQL join just tripled my row count.
 
-I’m pursuing an MSc in Information Technology specialising in Big Data Analytics at the Adventist University of Central Africa.
+## Got a minute? Make it rain in Kigali. 🌧️
 
-## Selected projects
+[**Open Shiftcast**](https://ines-cod.github.io/shiftcast/) · [Peek at the code](https://github.com/Ines-cod/shiftcast)
 
-### [Shiftcast · Interactive mobility forecast](https://ines-cod.github.io/shiftcast/)
+Pick a Friday in the city centre. Switch the weather from dry to heavy rain and see how many ride requests spill over capacity.
 
-When would ride requests exceed service capacity? Try a Kigali-inspired scenario, adjust the weather and replay a demand shock. This project uses synthetic data, Poisson regression and an interactive model monitor. The [source repository](https://github.com/Ines-cod/shiftcast) includes the training pipeline, FastAPI service, Dockerfile and tests.
+Then try to set off the alert in **Model monitor**. How far do you have to move the slider?
 
-### [Household poverty classification in Rwanda](https://github.com/Ines-cod/rwanda-poverty-classification)
+*The city is real. The trips and weather are simulated.*
 
-Does class weighting improve the way a model ranks households, or simply change which predictions cross the threshold? This scikit-learn experiment compares four models on held-out survey clusters and examines the trade-off between missed cases and false positives.
+## A few questions I’ve been chasing
 
-### [Fleet Hub · Vehicle history demo](https://github.com/Ines-cod/fleet-hub-demo)
+- **[What ends up in the same shopping basket?](https://github.com/Ines-cod/auca-bigdata-final-project)** A little detective work with PySpark, from abandoned carts to unexpected product pairings.
+- **[What happens when 1,000 meters start talking?](https://github.com/Ines-cod/smart-energy-grid-monitoring-system)** Follow simulated electricity readings from an MQTT message to a dashboard.
+- **[Who does a model miss?](https://github.com/Ines-cod/rwanda-poverty-classification)** An experiment with household survey data from Rwanda and the trade-offs behind a classification threshold.
+- **[Can two cars share a number plate?](https://github.com/Ines-cod/fleet-hub-demo)** Yes, if you ask on different days. A tiny SQLite mystery with seven tests.
 
-A registration plate can belong to different vehicles over time. This standalone Python and SQLite example uses fictional records to show how to reconstruct past assignments and prevent conflicting allocations. Seven tests cover the handover rules and historical queries.
+<details>
+<summary>One more thing about that SQL join…</summary>
 
-### [Smart energy monitoring](https://github.com/Ines-cod/smart-energy-grid-monitoring-system)
+Before you reach for `DISTINCT`, check the keys on both sides. Three matches might be three perfectly good rows. 🙂
 
-How do you move readings from 1,000 simulated meters into a dashboard? I co-developed a Python pipeline that streams measurements over MQTT into TimescaleDB. The project explores how database partitioning affects query time and storage.
-
-### [E-commerce analytics](https://github.com/Ines-cod/auca-bigdata-final-project)
-
-Where do shoppers drop out, and which products end up in the same basket? I used PySpark to link simulated browsing sessions with purchases and identify product pairs. The repository includes the charts, analysis scripts and data loaders for MongoDB and HBase.
-
-## What I’m exploring
-
-I’m interested in how machine learning can support urban mobility planning, especially when completed trips tell only part of the story. A rider who requests a trip and never gets a car still represents demand.
+</details>
